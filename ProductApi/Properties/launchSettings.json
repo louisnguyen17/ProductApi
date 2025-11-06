@@ -1,0 +1,16 @@
+﻿{
+ 
+  "profiles": {
+    "Tên_Dự_Án": { 
+      "commandName": "Project",
+      "dotnetRunMessages": true,
+      "launchBrowser": true, 
+      "launchUrl": "swagger", 
+      "applicationUrl": "https:http://localhost:5164",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      }
+    },
+  
+  }
+}
